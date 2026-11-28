@@ -187,6 +187,7 @@ const SEED_SLUGS = [
   'fd-laddering-how-it-works',
   'how-to-read-mutual-fund-factsheet',
   'etf-vs-mutual-fund-which-is-better',
+  'index-fund-vs-active-fund-which-wins',
 ];
 const STATIC_PAGES = ['about-us','contact','privacy-policy','disclaimer','terms-of-use'];
 export async function onRequest(context) {
