@@ -186,6 +186,7 @@ const SEED_SLUGS = [
   'how-to-build-credit-score-from-zero',
   'fd-laddering-how-it-works',
   'how-to-read-mutual-fund-factsheet',
+  'etf-vs-mutual-fund-which-is-better',
 ];
 const STATIC_PAGES = ['about-us','contact','privacy-policy','disclaimer','terms-of-use'];
 export async function onRequest(context) {
