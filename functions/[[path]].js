@@ -188,6 +188,7 @@ const SEED_SLUGS = [
   'how-to-read-mutual-fund-factsheet',
   'etf-vs-mutual-fund-which-is-better',
   'index-fund-vs-active-fund-which-wins',
+  'direct-vs-regular-mutual-fund-difference',
 ];
 const STATIC_PAGES = ['about-us','contact','privacy-policy','disclaimer','terms-of-use'];
 export async function onRequest(context) {
