@@ -193,6 +193,7 @@ const SEED_SLUGS = [
   'education-loan-guide-interest-emi-subsidy',
   'capital-gains-tax-on-mutual-funds-explained',
   'debt-fund-vs-fixed-deposit-which-is-better',
+  'sovereign-gold-bond-vs-gold-etf-vs-physical-gold',
 ];
 const STATIC_PAGES = ['about-us','contact','privacy-policy','disclaimer','terms-of-use'];
 export async function onRequest(context) {
