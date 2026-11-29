@@ -191,6 +191,7 @@ const SEED_SLUGS = [
   'direct-vs-regular-mutual-fund-difference',
   'how-much-to-save-for-retirement',
   'education-loan-guide-interest-emi-subsidy',
+  'capital-gains-tax-on-mutual-funds-explained',
 ];
 const STATIC_PAGES = ['about-us','contact','privacy-policy','disclaimer','terms-of-use'];
 export async function onRequest(context) {
