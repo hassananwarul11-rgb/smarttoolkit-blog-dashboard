@@ -194,6 +194,7 @@ const SEED_SLUGS = [
   'capital-gains-tax-on-mutual-funds-explained',
   'debt-fund-vs-fixed-deposit-which-is-better',
   'sovereign-gold-bond-vs-gold-etf-vs-physical-gold',
+  'how-to-choose-health-insurance-policy',
 ];
 const STATIC_PAGES = ['about-us','contact','privacy-policy','disclaimer','terms-of-use'];
 export async function onRequest(context) {
