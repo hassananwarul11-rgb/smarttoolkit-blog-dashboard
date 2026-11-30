@@ -199,6 +199,7 @@ const SEED_SLUGS = [
   'annuity-vs-swp-retirement-income',
   'how-much-life-insurance-do-i-need',
   'how-to-save-tax-on-salary',
+  'how-to-invest-5000-per-month',
 ];
 const STATIC_PAGES = ['about-us','contact','privacy-policy','disclaimer','terms-of-use'];
 export async function onRequest(context) {
