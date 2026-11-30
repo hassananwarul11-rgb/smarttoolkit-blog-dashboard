@@ -195,6 +195,7 @@ const SEED_SLUGS = [
   'debt-fund-vs-fixed-deposit-which-is-better',
   'sovereign-gold-bond-vs-gold-etf-vs-physical-gold',
   'how-to-choose-health-insurance-policy',
+  'how-to-save-for-child-education',
 ];
 const STATIC_PAGES = ['about-us','contact','privacy-policy','disclaimer','terms-of-use'];
 export async function onRequest(context) {
